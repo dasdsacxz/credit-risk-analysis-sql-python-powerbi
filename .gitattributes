@@ -1,0 +1,8 @@
+*.py -text
+*.sql -text
+*.csv -text
+*.pbix binary
+*.pdf binary
+*.webp binary
+*.md text eol=lf
+requirements.txt text eol=lf
