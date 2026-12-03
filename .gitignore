@@ -7,5 +7,3 @@ __pycache__/
 .DS_Store
 Thumbs.db
 ~$*
-docs/results/model_results_reproduced.csv
-docs/images/model_comparison.png
